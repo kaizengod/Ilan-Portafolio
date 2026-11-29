@@ -578,9 +578,11 @@
                       <span class="px-2 py-0.5 rounded bg-zinc-900 text-[10px] font-mono text-zinc-200 border border-zinc-800">Antigravity IA</span>
                       <span class="px-2 py-0.5 rounded bg-zinc-900 text-[10px] font-mono text-zinc-200 border border-zinc-800">Supabase</span>
                       <span class="px-2 py-0.5 rounded bg-zinc-900 text-[10px] font-mono text-zinc-200 border border-zinc-800">PostgreSQL</span>
+                      <span class="px-2 py-0.5 rounded bg-zinc-900 text-[10px] font-mono text-zinc-200 border border-zinc-800">PWA</span>
+                      <span class="px-2 py-0.5 rounded bg-zinc-900 text-[10px] font-mono text-zinc-200 border border-zinc-800">Vercel</span>
                     </div>
                     <p class="text-xs text-zinc-300 font-light">
-                      Aplicación web responsiva diseñada para gestión financiera diaria y control de caja.
+                      App instalable para gestión financiera diaria: multimoneda, pagos recurrentes, proyección del mes y alertas de presupuesto.
                     </p>
                   </div>
 
@@ -618,7 +620,7 @@
                 </div>
 
                 <p class="text-xs sm:text-sm text-zinc-300 leading-relaxed font-light">
-                  Construcción de una aplicación de finanzas personales diseñada para reemplazar hojas de cálculo tradicionales por una experiencia digital más accesible, persistente y sin fricción de registro.
+                  Aplicación de finanzas personales que reemplaza la hoja de cálculo: se instala en el teléfono, funciona sin conexión, maneja dólares, bolívares, pesos mexicanos y colombianos con la tasa de cada movimiento, y avisa de los pagos recurrentes antes de que venzan.
                 </p>
 
                 <!-- VER CASO COMPLETO & FINTRACK LINK BUTTONS -->
@@ -1750,22 +1752,25 @@
         year: '2026',
         coverImage: '/img/projects/dashboard/detras.webp',
         websiteUrl: 'https://fintrack-nine-mu.vercel.app',
-        tagline: 'Construcción de una aplicación de finanzas personales diseñada para reemplazar hojas de cálculo tradicionales por una experiencia digital más accesible, persistente y sin fricción.',
-        challenge: 'Las hojas de cálculo tradicionales son incómodas y lentas para registrar gastos diarios desde el teléfono móvil, lo que genera abandono del hábito financiero. Las aplicaciones comerciales suelen imponer suscripciones o publicidad intrusiva.',
-        approach: 'Diseñé una solución web ligera enfocada en velocidad de carga, registro de transacciones en pocos toques y visualización clara de ingresos, gastos y ahorro.',
-        build: 'Construí la aplicación utilizando Antigravity para desarrollo asistido por IA, Supabase para autenticación multiusuario y base de datos relacional PostgreSQL, y GitHub para control de versiones.',
-        creative: 'Diseñé una interfaz sobria en modo oscuro con gráficos limpios, barras de presupuesto y modales de registro directo sin pantallas intermedias innecesarias.',
+        tagline: 'Aplicación de finanzas personales instalable (PWA) que reemplaza la hoja de cálculo: registro en pocos toques, varias monedas con su tasa de cambio, pagos recurrentes con recordatorios y alertas de presupuesto.',
+        challenge: 'Las hojas de cálculo son incómodas para registrar gastos desde el teléfono, lo que hace que se abandone el hábito. Además, quien gana y gasta en varias monedas (dólares, bolívares, pesos) necesita convertir a mano con tasas que cambian a diario, y los pagos fijos se olvidan. Las apps comerciales suelen imponer suscripciones o publicidad.',
+        approach: 'Diseñé una aplicación web ligera centrada en tres cosas: registrar un movimiento en pocos toques, guardar la tasa de cambio de cada movimiento para que los totales en dólares no se distorsionen, y anticipar el mes con una proyección de gastos y alertas cuando un presupuesto se acerca a su límite.',
+        build: 'Construí la aplicación con desarrollo asistido por IA (Antigravity), Supabase para autenticación y base de datos PostgreSQL con seguridad por fila (cada usuario solo ve sus datos), GitHub para control de versiones y Vercel para el despliegue automático. Es una PWA instalable que funciona sin conexión, guarda fotos de las metas de ahorro y envía notificaciones push programadas para los pagos recurrentes.',
+        creative: 'Diseñé una interfaz sobria en modo oscuro con gráficos limpios, barras de presupuesto, metas de ahorro con foto y modales de registro directo sin pantallas intermedias.',
         resultsTitle: 'DESPLIEGUE Y USO REAL',
         metrics: null,
         resultsList: [
-          'Aplicación web completamente operativa y disponible en navegadores móviles y de escritorio.',
-          'Autenticación y partición de datos independiente para cada usuario en Supabase PostgreSQL.',
+          'Aplicación en producción, instalable en el teléfono y utilizable sin conexión.',
+          'Multimoneda: dólares, bolívares, pesos mexicanos y pesos colombianos, con tasa de cambio guardada en cada movimiento.',
+          'Pagos recurrentes con recordatorios por notificación push, proyección del mes y alertas de presupuesto.',
+          'Autenticación y datos aislados por usuario en Supabase PostgreSQL (seguridad por fila).',
           'Uso continuo por parte de un círculo personal para el control mensual de ingresos y egresos.',
           'Demostración de capacidad para identificar un problema, diseñar la solución y poner el producto digital en producción.'
         ],
         learnings: [
           'Fricción mínima: Reducir los pasos para registrar una transacción es la clave para mantener la constancia.',
           'Aceleración con IA: Herramientas como Antigravity permiten pasar de la idea a una aplicación con base de datos en tiempos reducidos.',
+          'Mejorar sobre uso real: Funciones como los pesos colombianos o los recordatorios surgieron de necesidades concretas de quienes ya usan la app.',
           'Enfoque en lo esencial: Una herramienta enfocada que resuelve un problema concreto resulta más efectiva que plataformas sobrecargadas.'
         ]
       },
