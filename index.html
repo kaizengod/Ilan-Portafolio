@@ -90,7 +90,7 @@
       </a>
 
       <!-- Dead-Centered Floating Nav Links (Mobile Scrollable, No Collision) -->
-      <nav class="flex items-center gap-3.5 sm:gap-8 text-[10px] sm:text-xs font-mono tracking-wider overflow-x-auto no-scrollbar whitespace-nowrap py-1 max-w-[calc(100%-5rem)] md:max-w-none md:absolute md:left-1/2 md:-translate-x-1/2">
+      <nav aria-label="Principal" class="hidden md:flex items-center gap-8 text-xs font-mono tracking-wider whitespace-nowrap py-1 md:absolute md:left-1/2 md:-translate-x-1/2">
         <a href="#work" class="text-zinc-300 hover:text-[#F97316] transition-colors uppercase shrink-0">PROYECTOS</a>
         <a href="#methodology" class="text-zinc-300 hover:text-[#F97316] transition-colors uppercase shrink-0">CÓMO PIENSO</a>
         <a href="#creative" class="text-zinc-300 hover:text-[#F97316] transition-colors uppercase shrink-0">CREATIVE WORK</a>
@@ -98,7 +98,20 @@
         <a href="#contact" class="text-zinc-300 hover:text-[#F97316] transition-colors uppercase shrink-0">CONTACTO</a>
       </nav>
 
+      <!-- Menú móvil (debajo de md) -->
+      <button id="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-mobile" class="md:hidden z-20 inline-flex items-center justify-center w-10 h-10 -mr-2 rounded-full text-zinc-200 hover:text-[#F97316] transition-colors">
+        <i data-lucide="menu" class="w-5 h-5"></i>
+      </button>
     </div>
+    <nav id="nav-mobile" aria-label="Principal (móvil)" class="md:hidden hidden border-t border-white/10 bg-zinc-950/95 backdrop-blur-xl">
+      <div class="px-4 py-2 flex flex-col font-mono text-xs tracking-wider">
+        <a href="#work" class="py-3 border-b border-white/5 text-zinc-200 hover:text-[#F97316] uppercase">PROYECTOS</a>
+        <a href="#methodology" class="py-3 border-b border-white/5 text-zinc-200 hover:text-[#F97316] uppercase">CÓMO PIENSO</a>
+        <a href="#creative" class="py-3 border-b border-white/5 text-zinc-200 hover:text-[#F97316] uppercase">CREATIVE WORK</a>
+        <a href="#about" class="py-3 border-b border-white/5 text-zinc-200 hover:text-[#F97316] uppercase">SOBRE MÍ</a>
+        <a href="#contact" class="py-3 text-zinc-200 hover:text-[#F97316] uppercase">CONTACTO</a>
+      </div>
+    </nav>
   </header>
 
   <!-- MAIN CONTENT FLOW -->
@@ -239,7 +252,7 @@
                 <span>INTRODUCCIÓN</span>
               </div>
               <h2 class="text-3xl sm:text-4xl font-display font-black tracking-tight text-white uppercase drop-shadow-md">
-                SOBRE MÍ
+                EN BREVE
               </h2>
               
               <!-- Badges -->
@@ -269,10 +282,6 @@
                 &ldquo;Soy Ilan Irausquin, Licenciado en Desarrollo Empresarial, enfocado en la intersección entre estrategia, marketing digital y tecnología.&rdquo;
               </p>
               
-              <p class="text-sm sm:text-base text-zinc-400 font-light leading-relaxed drop-shadow">
-                Me interesa transformar problemas de negocio en soluciones digitales, combinando investigación, creatividad, tecnología y medición.
-              </p>
-
               <div class="pt-2">
                 <a href="#about" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-zinc-950/90 hover:bg-[#F97316] text-zinc-200 hover:text-black border border-zinc-700 font-mono text-xs font-bold uppercase tracking-wider transition-all duration-200 group backdrop-blur-md shadow-xl">
                   <span>CONOCER MÁS</span>
@@ -1018,11 +1027,11 @@
           <!-- Main Story & Philosophy (Floating layout with yo.png cutout behind text) -->
           <div class="lg:col-span-7 space-y-6 relative">
             <!-- Cutout PNG 'yo.png' Positioned Behind Text Towards the Left (Shifted Higher Up) -->
-            <div class="absolute -left-10 sm:-left-24 -top-32 sm:-top-44 -bottom-10 w-72 sm:w-[28rem] pointer-events-none z-0 opacity-65 overflow-visible">
+            <div class="absolute -left-6 sm:-left-24 top-0 h-72 sm:h-auto sm:-bottom-10 w-64 sm:w-[28rem] pointer-events-none z-0 opacity-65 overflow-visible" style="-webkit-mask-image:linear-gradient(to bottom,#000 70%,transparent);mask-image:linear-gradient(to bottom,#000 70%,transparent)">
               <img loading="lazy" decoding="async" src="/img/yo.webp" alt="Ilan Irausquin" class="w-full h-full object-contain object-left-top filter brightness-110 contrast-105" />
             </div>
 
-            <div class="relative z-10 space-y-6 pt-20 sm:pt-28">
+            <div class="relative z-10 space-y-6 pt-60 sm:pt-28">
               <div class="inline-flex items-center gap-2 text-[11px] font-mono text-[#F97316] font-bold uppercase tracking-widest px-3.5 py-1.5 rounded-full bg-[#F97316]/10 border border-[#F97316]/20 backdrop-blur-md">
                 <i data-lucide="briefcase" class="w-3.5 h-3.5"></i>
                 <span>ILAN IRAUSQUIN — DESARROLLO EMPRESARIAL & TECH</span>
@@ -1079,7 +1088,7 @@
                 <div>
                   <div class="flex items-center justify-between text-xs font-mono mb-1">
                     <span class="text-white font-bold">Español</span>
-                    <span class="text-[#F97316] font-bold">Nativo (100%)</span>
+                    <span class="text-[#F97316] font-bold">Nativo</span>
                   </div>
                   <div class="w-full h-1.5 bg-zinc-900 rounded-full overflow-hidden">
                     <div class="w-full h-full bg-[#F97316] rounded-full"></div>
@@ -1089,11 +1098,12 @@
                 <div>
                   <div class="flex items-center justify-between text-xs font-mono mb-1">
                     <span class="text-white font-bold">Inglés</span>
-                    <span class="text-indigo-400 font-bold">B2 / Intermedio-Avanzado (80%)</span>
+                    <span class="text-indigo-400 font-bold">B2 · Intermedio-avanzado</span>
                   </div>
-                  <div class="w-full h-1.5 bg-zinc-900 rounded-full overflow-hidden">
-                    <div class="w-[80%] h-full bg-indigo-500 rounded-full"></div>
+                  <div class="grid grid-cols-6 gap-1" role="img" aria-label="Nivel B2 en la escala MCER (A1 a C2)">
+                    <span class="h-1.5 rounded-full bg-indigo-500"></span><span class="h-1.5 rounded-full bg-indigo-500"></span><span class="h-1.5 rounded-full bg-indigo-500"></span><span class="h-1.5 rounded-full bg-indigo-500"></span><span class="h-1.5 rounded-full bg-zinc-800"></span><span class="h-1.5 rounded-full bg-zinc-800"></span>
                   </div>
+                  <div class="grid grid-cols-6 gap-1 mt-1 text-[9px] font-mono text-zinc-500 text-center"><span>A1</span><span>A2</span><span>B1</span><span class="text-indigo-300 font-bold">B2</span><span>C1</span><span>C2</span></div>
                 </div>
               </div>
             </div>
@@ -1445,6 +1455,23 @@
 
   <script>
     lucide.createIcons();
+
+    // Menú móvil
+    (function () {
+      const btn = document.getElementById('nav-toggle');
+      const menu = document.getElementById('nav-mobile');
+      if (!btn || !menu) return;
+      const setOpen = (open) => {
+        menu.classList.toggle('hidden', !open);
+        btn.setAttribute('aria-expanded', String(open));
+        btn.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+        btn.innerHTML = '<i data-lucide="' + (open ? 'x' : 'menu') + '" class="w-5 h-5"></i>';
+        if (window.lucide) window.lucide.createIcons();
+      };
+      btn.addEventListener('click', () => setOpen(menu.classList.contains('hidden')));
+      menu.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => setOpen(false)));
+      document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setOpen(false); });
+    })();
 
     // ----------------------------------------------------
     // HERO BACKGROUND SCROLL ANIMATION (Canvas Frame Sequence)
