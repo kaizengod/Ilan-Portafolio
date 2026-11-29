@@ -29,3 +29,9 @@ Vercel ejecuta `npm run build` y publica `dist/` (ver `vercel.json`).
 ## Agregar imágenes
 
 Convertir a WebP antes de subirlas (calidad ~80, máx. 1600 px de ancho). Una imagen PNG de 3 MB suele quedar en menos de 250 KB sin diferencia visible.
+
+## Versión en inglés
+
+`/en/` se genera automáticamente desde `index.html` con `scripts/i18n.mjs` (corre en `npm run dev` y `npm run build`).
+Al cambiar un texto en español, agrega o actualiza su traducción en `i18n/en.json` (clave = texto exacto en español).
+Al compilar, el script avisa qué traducciones quedaron sin usar.
