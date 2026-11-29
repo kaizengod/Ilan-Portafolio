@@ -5,29 +5,45 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>ILAN IRAUSQUIN — Portafolio Profesional & Estrategia Digital</title>
   <meta name="description" content="Licenciado en Desarrollo Empresarial. Estrategia de Negocios, Marketing Digital, Tecnología y Creatividad asistida por IA.">
+  <link rel="canonical" href="https://ilan-portafolio.vercel.app/">
+  <meta name="theme-color" content="#0A0A0A">
+  <meta name="author" content="Ilan Irausquin">
 
-  <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: {
-        extend: {
-          colors: {
-            brand: {
-              orange: '#F97316',
-              dark: '#0A0A0A',
-              card: '#121212',
-            }
-          },
-          fontFamily: {
-            sans: ['Inter', 'sans-serif'],
-            display: ['Outfit', 'sans-serif'],
-            mono: ['JetBrains Mono', 'monospace'],
-          }
-        }
-      }
-    }
+  <!-- Ícono de pestaña -->
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+  <!-- Vista previa al compartir (WhatsApp, LinkedIn, Facebook, X) -->
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="Ilan Irausquin">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:url" content="https://ilan-portafolio.vercel.app/">
+  <meta property="og:title" content="Ilan Irausquin — Estrategia de negocios, marketing digital y tecnología">
+  <meta property="og:description" content="Licenciado en Desarrollo Empresarial en Tijuana. Estrategia, marketing digital, producto web y creatividad asistida por IA. Disponible presencial o remoto.">
+  <meta property="og:image" content="https://ilan-portafolio.vercel.app/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Ilan Irausquin — Portafolio profesional">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ilan Irausquin — Estrategia de negocios, marketing digital y tecnología">
+  <meta name="twitter:description" content="Licenciado en Desarrollo Empresarial en Tijuana. Estrategia, marketing digital, producto web y creatividad asistida por IA.">
+  <meta name="twitter:image" content="https://ilan-portafolio.vercel.app/og.jpg">
+
+  <!-- Datos estructurados para buscadores -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Ilan Irausquin",
+    "url": "https://ilan-portafolio.vercel.app/",
+    "image": "https://ilan-portafolio.vercel.app/og.jpg",
+    "jobTitle": "Licenciado en Desarrollo Empresarial",
+    "knowsAbout": ["Estrategia de negocios", "Marketing digital", "Meta Ads", "Desarrollo web", "Inteligencia artificial generativa"],
+    "alumniOf": {"@type": "CollegeOrUniversity", "name": "Universidad Nacional Experimental Francisco de Miranda (UNEFM)"},
+    "address": {"@type": "PostalAddress", "addressLocality": "Tijuana", "addressRegion": "Baja California", "addressCountry": "MX"},
+    "sameAs": ["https://www.linkedin.com/in/ilan-irausquin-b083571b6/", "https://www.behance.net/ilanirausquin"]
+  }
   </script>
 
   <!-- Google Fonts -->
@@ -36,7 +52,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&family=Outfit:wght@400;600;700;800;900&family=Playfair+Display:ital,wght@1,400;1,600&display=swap" rel="stylesheet">
 
   <!-- Lucide Icons CDN -->
-  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="https://unpkg.com/lucide@1.83.0/dist/umd/lucide.min.js"></script>
 
   <style>
     body {
@@ -58,6 +74,8 @@
       scrollbar-width: none;
     }
   </style>
+  <!-- Tailwind CSS compilado (antes: cdn.tailwindcss.com, solo apto para desarrollo) -->
+  <link rel="stylesheet" href="/styles/tailwind.css" />
 </head>
 <body class="min-h-screen bg-[#0A0A0A] text-[#F0F0F0] font-sans selection:bg-[#F97316] selection:text-black antialiased">
 
@@ -206,7 +224,7 @@
         <div class="relative p-6 sm:p-10 rounded-3xl border border-zinc-800/80 overflow-hidden shadow-2xl group bg-zinc-950">
           
           <!-- Background Image -->
-          <img src="./fondo_sobre_mi.jpg" alt="Fondo Sobre Mí" class="absolute inset-0 w-full h-full object-cover object-center opacity-80 pointer-events-none transition-transform duration-700 group-hover:scale-105">
+          <img src="/img/fondo-sobre-mi.webp" alt="Fondo Sobre Mí" class="absolute inset-0 w-full h-full object-cover object-center opacity-80 pointer-events-none transition-transform duration-700 group-hover:scale-105">
 
           <!-- Dark Overlay for Readability -->
           <div class="absolute inset-0 bg-gradient-to-r from-black/80 via-black/60 to-black/85 pointer-events-none"></div>
@@ -320,7 +338,7 @@
             
             <!-- Card Background Image (Detrás) -->
             <div class="absolute inset-0 z-0 pointer-events-none">
-              <img src="./projects/bodegon/detras.JPG" alt="Bodegón Background" class="w-full h-full object-cover opacity-65 brightness-95 contrast-105 group-hover:scale-105 transition-transform duration-700">
+              <img loading="lazy" decoding="async" src="/img/projects/bodegon/detras.webp" alt="Bodegón Background" class="w-full h-full object-cover opacity-65 brightness-95 contrast-105 group-hover:scale-105 transition-transform duration-700">
               <div class="absolute inset-0 bg-gradient-to-r from-zinc-950/95 via-zinc-950/65 to-zinc-950/30"></div>
               <div class="absolute inset-0 bg-gradient-to-t from-zinc-950/80 via-transparent to-transparent"></div>
             </div>
@@ -333,7 +351,7 @@
                   
                   <!-- Front Image (Delante) -->
                   <div class="relative h-28 sm:h-48 overflow-hidden border-b border-zinc-800">
-                    <img src="./projects/bodegon/delante.JPG" alt="Bodegón Feature" class="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-500">
+                    <img loading="lazy" decoding="async" src="/img/projects/bodegon/delante.webp" alt="Bodegón Feature" class="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-500">
                     <div class="absolute inset-0 bg-gradient-to-t from-[#0e0e11] via-transparent to-transparent"></div>
                   </div>
 
@@ -426,7 +444,7 @@
             
             <!-- Card Background Image (Detrás) -->
             <div class="absolute inset-0 z-0 pointer-events-none">
-              <img src="./projects/abc/detras.png" alt="ABC Poker Background" class="w-full h-full object-cover opacity-65 brightness-95 contrast-105 group-hover:scale-105 transition-transform duration-700">
+              <img loading="lazy" decoding="async" src="/img/projects/abc/detras.webp" alt="ABC Poker Background" class="w-full h-full object-cover opacity-65 brightness-95 contrast-105 group-hover:scale-105 transition-transform duration-700">
               <div class="absolute inset-0 bg-gradient-to-r from-zinc-950/95 via-zinc-950/65 to-zinc-950/30"></div>
               <div class="absolute inset-0 bg-gradient-to-t from-zinc-950/80 via-transparent to-transparent"></div>
             </div>
@@ -439,7 +457,7 @@
                   
                   <!-- Front Image (Delante) -->
                   <div class="relative h-28 sm:h-48 overflow-hidden border-b border-zinc-800">
-                    <img src="./projects/abc/delante.png" alt="ABC Poker Feature" class="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-500">
+                    <img loading="lazy" decoding="async" src="/img/projects/abc/delante.webp" alt="ABC Poker Feature" class="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-500">
                     <div class="absolute inset-0 bg-gradient-to-t from-[#0e0e11] via-transparent to-transparent"></div>
                   </div>
 
@@ -528,7 +546,7 @@
             
             <!-- Card Background Image (Detrás) -->
             <div class="absolute inset-0 z-0 pointer-events-none">
-              <img src="./projects/dashboard/detras.png" alt="Dashboard Background" class="w-full h-full object-cover opacity-65 brightness-95 contrast-105 group-hover:scale-105 transition-transform duration-700">
+              <img loading="lazy" decoding="async" src="/img/projects/dashboard/detras.webp" alt="Dashboard Background" class="w-full h-full object-cover opacity-65 brightness-95 contrast-105 group-hover:scale-105 transition-transform duration-700">
               <div class="absolute inset-0 bg-gradient-to-r from-zinc-950/95 via-zinc-950/65 to-zinc-950/30"></div>
               <div class="absolute inset-0 bg-gradient-to-t from-zinc-950/80 via-transparent to-transparent"></div>
             </div>
@@ -617,7 +635,7 @@
             
             <!-- Card Background Image (Detrás) -->
             <div class="absolute inset-0 z-0 pointer-events-none">
-              <img src="./tesis/detras.png" alt="Tesis Background" class="w-full h-full object-cover opacity-65 brightness-95 contrast-105 group-hover:scale-105 transition-transform duration-700">
+              <img loading="lazy" decoding="async" src="/img/tesis/detras.webp" alt="Tesis Background" class="w-full h-full object-cover opacity-65 brightness-95 contrast-105 group-hover:scale-105 transition-transform duration-700">
               <div class="absolute inset-0 bg-gradient-to-r from-zinc-950/95 via-zinc-950/65 to-zinc-950/30"></div>
               <div class="absolute inset-0 bg-gradient-to-t from-zinc-950/80 via-transparent to-transparent"></div>
             </div>
@@ -630,7 +648,7 @@
                   
                   <!-- Front Image (Delante: Logo Bodegón) -->
                   <div class="relative h-28 sm:h-48 overflow-hidden border-b border-zinc-800">
-                    <img src="./projects/bodegon/delante.JPG" alt="Bodegón Tesis Logo Feature" class="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-500">
+                    <img loading="lazy" decoding="async" src="/img/projects/bodegon/delante.webp" alt="Bodegón Tesis Logo Feature" class="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-500">
                     <div class="absolute inset-0 bg-gradient-to-t from-[#0e0e11] via-transparent to-transparent"></div>
                   </div>
 
@@ -695,7 +713,7 @@
                     <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
                   </button>
 
-                  <a href="./tesis/7. TEG Ilan y Andrea 1.pdf" download="Ilan_Irausquin_Tesis_UNEFM.pdf" target="_blank" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-zinc-900/90 hover:bg-zinc-800 text-white border border-zinc-700 font-mono text-xs font-bold tracking-wider uppercase transition-all duration-200 shadow-md group/link">
+                  <a href="/tesis/7.%20TEG%20Ilan%20y%20Andrea%201.pdf" download="Ilan_Irausquin_Tesis_UNEFM.pdf" target="_blank" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-zinc-900/90 hover:bg-zinc-800 text-white border border-zinc-700 font-mono text-xs font-bold tracking-wider uppercase transition-all duration-200 shadow-md group/link">
                     <i data-lucide="download" class="w-3.5 h-3.5 text-[#F97316]"></i>
                     <span>DESCARGAR TESIS PDF</span>
                     <i data-lucide="file-text" class="w-3.5 h-3.5 text-zinc-400 group-hover/link:translate-x-0.5 transition-transform"></i>
@@ -902,7 +920,7 @@
       
       <!-- Section Background Image -->
       <div class="absolute inset-0 z-0 pointer-events-none overflow-hidden">
-        <img src="./background creative.jpg?v=2" alt="Background Creative" class="w-full h-full object-cover opacity-85 brightness-105 contrast-105" />
+        <img loading="lazy" decoding="async" src="/img/creative-bg.webp" alt="Background Creative" class="w-full h-full object-cover opacity-85 brightness-105 contrast-105" />
         <div class="absolute inset-0 bg-gradient-to-b from-[#0A0A0A]/40 via-transparent to-[#0A0A0A]/60"></div>
         <div class="absolute inset-0 bg-gradient-to-r from-[#0A0A0A]/40 via-transparent to-[#0A0A0A]/40"></div>
       </div>
@@ -964,7 +982,7 @@
       
       <!-- Section Background Image -->
       <div class="absolute inset-0 z-0 pointer-events-none overflow-hidden">
-        <img src="./fondo sobre mi.jpg" alt="Fondo Sobre Mí" class="w-full h-full object-cover opacity-85 brightness-105 contrast-105" />
+        <img loading="lazy" decoding="async" src="/img/fondo-sobre-mi.webp" alt="Fondo Sobre Mí" class="w-full h-full object-cover opacity-85 brightness-105 contrast-105" />
         <div class="absolute inset-0 bg-gradient-to-b from-[#0A0A0A]/40 via-transparent to-[#0A0A0A]/60"></div>
         <div class="absolute inset-0 bg-gradient-to-r from-[#0A0A0A]/40 via-transparent to-[#0A0A0A]/40"></div>
       </div>
@@ -987,7 +1005,7 @@
             </h2>
           </div>
           <div>
-            <a href="./cv.pdf" download="CV_Ilan_Irausquin.pdf" target="_blank" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white hover:bg-[#F97316] text-black font-mono text-xs font-bold uppercase tracking-wider transition-all duration-200 shadow-lg shadow-white/5 hover:shadow-[#F97316]/20">
+            <a href="/cv.pdf" download="CV_Ilan_Irausquin.pdf" target="_blank" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white hover:bg-[#F97316] text-black font-mono text-xs font-bold uppercase tracking-wider transition-all duration-200 shadow-lg shadow-white/5 hover:shadow-[#F97316]/20">
               <i data-lucide="file-text" class="w-4 h-4"></i>
               <span>VER CURRÍCULUM (CV)</span>
             </a>
@@ -1001,7 +1019,7 @@
           <div class="lg:col-span-7 space-y-6 relative">
             <!-- Cutout PNG 'yo.png' Positioned Behind Text Towards the Left (Shifted Higher Up) -->
             <div class="absolute -left-10 sm:-left-24 -top-32 sm:-top-44 -bottom-10 w-72 sm:w-[28rem] pointer-events-none z-0 opacity-65 overflow-visible">
-              <img src="./yo.png" alt="Ilan Irausquin" class="w-full h-full object-contain object-left-top filter brightness-110 contrast-105" />
+              <img loading="lazy" decoding="async" src="/img/yo.webp" alt="Ilan Irausquin" class="w-full h-full object-contain object-left-top filter brightness-110 contrast-105" />
             </div>
 
             <div class="relative z-10 space-y-6 pt-20 sm:pt-28">
@@ -1364,7 +1382,7 @@
               Tijuana, Baja California, México • Disponible para trabajo presencial o remoto.
             </p>
             <a
-              href="./cv.pdf"
+              href="/cv.pdf"
               download="CV_Ilan_Irausquin.pdf"
               target="_blank"
               class="text-[#F97316] hover:underline inline-flex items-center gap-1 text-[11px] pt-1 uppercase tracking-wider font-bold"
@@ -1442,7 +1460,7 @@
 
     function getHeroFrameSrc(index) {
       const frameNum = String(index + 1).padStart(3, '0');
-      return `./scroll animation/ezgif-frame-${frameNum}.jpg`;
+      return `/img/hero/frame-${frameNum}.jpg`;
     }
 
     function drawHeroFrame(img) {
@@ -1520,14 +1538,29 @@
       if (!heroCanvas) return;
       resizeHeroCanvas();
 
+      // El primer cuadro se carga de inmediato; los 120 restantes se piden después de que la página
+      // terminó de cargar, en lotes, para que el contenido aparezca primero.
       for (let i = 0; i < TOTAL_HERO_FRAMES; i++) {
         const img = new Image();
-        img.src = getHeroFrameSrc(i);
+        img.decoding = 'async';
         img.onload = () => {
           if (i === 0) drawHeroFrame(img);
+          else if (i === Math.round(heroCurrentFrame)) drawHeroFrame(img);
         };
         heroFrameImages.push(img);
       }
+      heroFrameImages[0].src = getHeroFrameSrc(0);
+      const loadRestOfFrames = () => {
+        let next = 1;
+        const batch = () => {
+          const end = Math.min(next + 12, TOTAL_HERO_FRAMES);
+          for (; next < end; next++) heroFrameImages[next].src = getHeroFrameSrc(next);
+          if (next < TOTAL_HERO_FRAMES) setTimeout(batch, 120);
+        };
+        batch();
+      };
+      if (document.readyState === 'complete') loadRestOfFrames();
+      else window.addEventListener('load', loadRestOfFrames, { once: true });
 
       window.addEventListener('resize', resizeHeroCanvas, { passive: true });
       window.addEventListener('scroll', onHeroScroll, { passive: true });
@@ -1628,7 +1661,7 @@
         subtitle: 'Investigación de consumidor, expansión de espacio y campaña de contenido.',
         role: 'Estratega de Negocios y Productor Creativo',
         year: '2024 - 2025',
-        coverImage: './projects/bodegon/delante.JPG',
+        coverImage: '/img/projects/bodegon/delante.webp',
         websiteUrl: 'https://www.instagram.com/reel/DLtBdNBSp3b/?igsi=bWI0ZTVzNm5senhr',
         tagline: 'Identificación de una demanda desatendida de consumo in-situ mediante investigación de consumidores, lo que impulsó la construcción física de un patio exterior y posteriormente una campaña audiovisual basada en la cultura interna de la comunidad.',
         challenge: 'Bodegón Rodrigues 2004 contaba con un flujo comercial constante, pero carecía de datos estructurados sobre cómo los clientes percibían la marca y si buscaban experiencias de consumo social en el establecimiento. El negocio requería validación empírica antes de invertir capital en ampliaciones físicas y pauta publicitaria.',
@@ -1661,7 +1694,7 @@
         subtitle: 'Desarrollo proactivo de la primera presencia web oficial, arquitectura digital y estrategia de adquisición.',
         role: 'Estratega Digital y Desarrollador Web',
         year: '2026',
-        coverImage: './projects/abc/delante.png',
+        coverImage: '/img/projects/abc/delante.webp',
         websiteUrl: 'https://abcpokerclub.com',
         tagline: 'Desarrollo proactivo de la primera plataforma web oficial para ABC Poker —que previamente no contaba con página web—, optimizando la arquitectura de información, la comunicación visual y preparando el embudo de adquisición.',
         challenge: 'ABC Poker no contaba con página web ni presencia digital previa. De manera proactiva, identifiqué la oportunidad y construí su primera plataforma web oficial desde cero para comunicar con claridad las reglas del club, modalidades de juego, calendarios de torneos y eliminar la fricción al incorporar nuevos jugadores.',
@@ -1688,7 +1721,7 @@
         subtitle: 'Aplicación web para gestión financiera diaria y reemplazo de hojas de cálculo.',
         role: 'Product Design & Development',
         year: '2026',
-        coverImage: './projects/dashboard/detras.png',
+        coverImage: '/img/projects/dashboard/detras.webp',
         websiteUrl: 'https://fintrack-nine-mu.vercel.app',
         tagline: 'Construcción de una aplicación de finanzas personales diseñada para reemplazar hojas de cálculo tradicionales por una experiencia digital más accesible, persistente y sin fricción.',
         challenge: 'Las hojas de cálculo tradicionales son incómodas y lentas para registrar gastos diarios desde el teléfono móvil, lo que genera abandono del hábito financiero. Las aplicaciones comerciales suelen imponer suscripciones o publicidad intrusiva.',
@@ -1715,8 +1748,8 @@
         subtitle: 'Análisis de dinámicas competitivas del comercio minorista mediante las 5 Fuerzas de Porter.',
         role: 'Investigador Principal',
         year: '2025',
-        coverImage: './projects/bodegon/delante.JPG',
-        pdfUrl: './tesis/7. TEG Ilan y Andrea 1.pdf',
+        coverImage: '/img/projects/bodegon/delante.webp',
+        pdfUrl: '/tesis/7.%20TEG%20Ilan%20y%20Andrea%201.pdf',
         tagline: 'Trabajo Especial de Grado basado en el análisis de las dinámicas competitivas del comercio minorista mediante las 5 Fuerzas de Porter, formulando estrategias gerenciales aplicadas a Bodegón Rodrigues 2004.',
         challenge: 'Las pequeñas y medianas empresas comerciales a menudo operan por intuición sin marcos de análisis competitivo estructurados, lo que las deja vulnerables ante cambios en el comportamiento del consumidor y la rivalidad del sector.',
         approach: 'Desarrollé un diagnóstico empresarial integral aplicando el modelo de las Cinco Fuerzas de Michael Porter, adaptado a las características y realidades del comercio minorista local.',
@@ -1779,7 +1812,7 @@
 
       let coverHTML = p.coverImage ? `
         <div class="relative h-56 sm:h-72 w-full rounded-2xl overflow-hidden border border-zinc-800 mb-6 shadow-2xl">
-          <img src="${p.coverImage}" alt="${p.title}" class="w-full h-full object-cover object-top">
+          <img loading="lazy" decoding="async" src="${p.coverImage}" alt="${p.title}" class="w-full h-full object-cover object-top">
           <div class="absolute inset-0 bg-gradient-to-t from-[#0A0A0A] via-transparent to-transparent"></div>
         </div>
       ` : '';
